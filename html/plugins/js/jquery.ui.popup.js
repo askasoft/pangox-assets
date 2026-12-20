@@ -110,7 +110,9 @@
 	function _align($p, trigger, position) {
 		$p.css({
 			display: 'block',
-			visibility: 'hidden'
+			visibility: 'hidden',
+			left: 0,
+			top: 0
 		});
 
 		var p, ac, $a = $p.find('.ui-popup-arrow').hide();
@@ -167,7 +169,7 @@
 		return $('.ui-popup-wrap:visible>.ui-popup-frame>.ui-popup');
 	}
 	function _wrapper($c) {
-		return $c.parent().parent('.ui-popup-wrap');
+		return $c.closest('.ui-popup-wrap');
 	}
 	function _data($c) {
 		return $c.data('popup');
